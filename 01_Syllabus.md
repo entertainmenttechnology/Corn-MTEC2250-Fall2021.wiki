@@ -180,7 +180,7 @@ WEEKLY ASSIGNMENT
 * Illustrator tutorials  
 * Digital transposition and drawing  
 
-**WEEK 4: F 9/24**
+**WEEK 4: F 9/24**  
 Group A: In-person (Voorhees V-225)  
 Group B: Online (Zoom)  
 
@@ -227,7 +227,7 @@ LAB (Group A)
 WEEKLY ASSIGNMENT  
 * 3D design assignment  
 
-**WEEK 7: F 10/15**
+**WEEK 7: F 10/15**  
 Group A: Online (Zoom)  
 Group B: In-person (Voorhees V-225)  
 
@@ -289,7 +289,7 @@ LAB (Group A)
 WEEKLY ASSIGNMENT  
 * Cardboard prototype of final project  
 
-**WEEK 12: F 11/19**
+**WEEK 12: F 11/19**  
 Group A: Online (Zoom)  
 Group B: In-person (Voorhees V-225)  
 
