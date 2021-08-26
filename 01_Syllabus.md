@@ -148,9 +148,9 @@ WEEKLY ASSIGNMENT
 
 **(NO CLASS ON 09/3)**
 
-**WEEK 2: F 9/10**  
-Group A: In-person (Voorhees V-225) 
-Group B: Online (Zoom) 
+**WEEK 2: F 9/10**   
+Group A: In-person (Voorhees V-225)  
+Group B: Online (Zoom)  
 
 TOPIC  
 * Basic prototyping techniques and materials  
@@ -164,7 +164,7 @@ LAB (Group A)
 WEEKLY ASSIGNMENT  
 * Toy disassembly and hand drawing  
 
-**WEEK 3: F 9/17**
+**WEEK 3: F 9/17**  
 Group A: Online (Zoom)  
 Group B: In-person (Voorhees V-225)    
 
