@@ -140,7 +140,7 @@ Groups A and B: Online (Zoom)
 TOPIC
 * Introductions  
 * Why are products designed the way they are?  
-* Dimensions and tolerances. 
+* Dimensions and precision  
 
 WEEKLY ASSIGNMENT
 * Ensure you have all materials for next week's class  
@@ -204,6 +204,7 @@ Group B: In-person (Voorhees V-225)
 TOPIC  
 * CNC fabrication techniques  
 * Fusion 360 for CNC design  
+* Tolerances  
 * Midterm project introduction  
 
 LAB (Group B)  
