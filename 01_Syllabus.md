@@ -14,7 +14,7 @@ Course site: [https://github.com/entertainmenttechnology/Corn-MTEC2250-Fall2021]
 Zoom Link: [https://us02web.zoom.us/j/83340387563?pwd=TTVpTmlxM08yS3R5QXMvU1doczlvdz09](https://us02web.zoom.us/j/83340387563?pwd=TTVpTmlxM08yS3R5QXMvU1doczlvdz09)  
 Slack: [https://mtec2250-fa21-f.slack.com/](https://mtec2250-fa21-f.slack.com/)  
 Email: [JCorn@citytech.cuny.edu](mailto:JCorn@citytech.cuny.edu)  
-
+Office hours: Remotely, Tuesdays 2-3 PM, Fridays 1:30-2:30PM + by appointment  
 Office hours: Sign up for office hour time slots through the Calendly link: [https://calendly.com/jcorn-mtec](https://calendly.com/jcorn-mtec)
 
 ### COURSE DESCRIPTION
@@ -169,8 +169,8 @@ Group A: Online (Zoom)
 Group B: In-person (Voorhees V-225)    
 
 TOPIC  
-* Vector graphics  
-* Illustrator introduction  
+* Vector graphics and CAD tools 
+* Fusion 360 introduction  
 * Fabrication drawings  
 
 LAB (Group B)  
@@ -178,7 +178,7 @@ LAB (Group B)
 * Form exploration  
 
 WEEKLY ASSIGNMENT  
-* Illustrator tutorials  
+* Fusion 360 tutorials  
 * Digital transposition and drawing  
 
 **WEEK 4: F 9/24**  
@@ -186,9 +186,7 @@ Group A: In-person (Voorhees V-225)
 Group B: Online (Zoom)  
 
 TOPIC  
-* Laser cutting techniques  
-* Computer-Aided Design tools  
-* Fusion 360 introduction  
+* Laser cutting techniques   
 
 LAB (Group A)  
 * Laser cutting lab visit  
