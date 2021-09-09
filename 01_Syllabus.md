@@ -287,7 +287,7 @@ LAB (Group A)
 * Wood shop training  
 
 WEEKLY ASSIGNMENT  
-* Cardboard prototype of final project  
+* Chipboard prototype of final project  
 
 **WEEK 12: F 11/19**  
 Group A: Online (Zoom)  
