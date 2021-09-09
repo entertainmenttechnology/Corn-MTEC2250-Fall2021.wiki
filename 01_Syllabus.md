@@ -158,7 +158,7 @@ TOPIC
 * Introduction to fasteners and adhesives  
 
 LAB (Group A)  
-* Cardboard prototyping  
+* Chipboard prototyping  
 * Form exploration  
 
 WEEKLY ASSIGNMENT  
@@ -174,7 +174,7 @@ TOPIC
 * Fabrication drawings  
 
 LAB (Group B)  
-* Cardboard prototyping  
+* Chipboard prototyping  
 * Form exploration  
 
 WEEKLY ASSIGNMENT  
@@ -193,7 +193,7 @@ LAB (Group A)
 * Materials and methods  
 
 WEEKLY ASSIGNMENT  
-* Design laser cut cardboard box using tabs, folds, other techniques   
+* Design laser cut chipboard box using tabs, folds, other techniques   
 
 **WEEK 5: F 10/1**  
 Group A: Online (Zoom)  
