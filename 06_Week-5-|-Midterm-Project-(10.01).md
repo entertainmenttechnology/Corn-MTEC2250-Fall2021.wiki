@@ -19,7 +19,9 @@ Produce 10 sketches of different ideas for this project. The goal is to generate
 
 * Each sketch should be simple. If you are spending more than 5 minutes on each sketch, you are taking too long.
 
-* For this class, a good sketch is being able to expres an idea. It doesn't need to be realistic or have shading.
+* For this class, a good sketch is being able to express an idea. It doesn't need to be realistic or have shading.
+
+Send all 10 sketches to me as a DM, and **be sure to put a note on the one you want to produce for your midterm project.**
 
 ### **Prototype Progress Check-in:**  
 Send documentation of your progress on your prototype in PDF format illustrating your process. Include your initial sketches, what steps you took so far, and what you will be working on across the next week. DM to me on Slack.
