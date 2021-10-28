@@ -249,7 +249,7 @@ TOPIC
 * Midterm Project Critiques
 
 **WEEK 9: F 10/29**  
-Groups A and B: Online (Zoom)  
+Groups A and B: Online (Asynchronous)  
 
 TOPIC  
 * Electronics basics  
