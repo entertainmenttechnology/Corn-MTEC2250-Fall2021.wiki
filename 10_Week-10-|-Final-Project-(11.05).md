@@ -3,7 +3,7 @@ Design something that demonstrates what you learned this semester. Choose from o
 
 * Complex multi-part 3D printed assembly
 
-* Multi-process object (Laser + 3D print, or hand cut chipboard + 3D print)
+* Multi-process object (Laser, 3D print, woodshop or hand cut chipboard - use 2 or more of these processes)
 
 * Complex design interfacing with an existing object
 
