@@ -9,6 +9,8 @@ Design something that demonstrates what you learned this semester. Choose from o
 
 * PCB interfacing with object (existing or fabricated)
 
+Refer to the 3D printing and laser cutter policy pages on our Wiki to know how to submit files to the corresponding labs.  
+
 ## **Final Project Schedule:**
 * 11/12 - Final Project Proposal Due
 * 11/19 - Chipboard Prototype Due
