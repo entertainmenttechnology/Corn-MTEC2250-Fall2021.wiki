@@ -269,9 +269,6 @@ TOPIC
 * Working with wood  
 * Shop tool introduction  
 
-LAB (Group B)  
-* Wood shop training  
-
 WEEKLY ASSIGNMENT  
 * Final project concept  
 
@@ -295,11 +292,10 @@ Group B: In-person (Voorhees V-225)
 
 TOPIC  
 * Manufacturing techniques  
-* Molds and casting demonstration  
+* Molds and casting demonstration 
 
 LAB (Group B)  
-* Soldering PCBs  
-* Final project work  
+* Wood shop training  
 
 WEEKLY ASSIGNMENT  
 * Work on final projects  
@@ -307,14 +303,13 @@ WEEKLY ASSIGNMENT
 **(NO CLASS ON 11/26)**
 
 **WEEK 13: F 12/3**  
-Group A: In-person (Voorhees V-225)  
-Group B: Online (Zoom)  
+Group A and B: In-person (Voorhees V-225)  
 
 TOPIC  
 * Finishing your project  
 * Sanding, painting, staining  
 
-LAB (Group A)  
+LAB (Group A and B)  
 * Soldering PCBs  
 * Final project work  
 
@@ -322,10 +317,9 @@ WEEKLY ASSIGNMENT
 * Work on final projects  
 
 **WEEK 14: F 12/10**  
-Group A: In-person (Voorhees V-225) 10:00am - 11:40am  
-Group B: In-person (Voorhees V-225) 11:50am - 1:20pm  
+Group A and B: In-person (Voorhees V-225)
 
-LAB  
+LAB  (Group A and B)
 * Final project progress review  
 * Project work  
 
@@ -333,6 +327,6 @@ WEEKLY ASSIGNMENT
 * Work on final projects  
 
 **WEEK 15: F 12/17**  
-Groups A and B: Online (Zoom)  
+Groups A and B: In-person (Voorhees V-225) 
 
 FINAL PROJECTS DUE: Project Presentations / Critiques  
