@@ -9,7 +9,7 @@ Design something that demonstrates what you learned this semester. Choose from o
 
 * PCB interfacing with object (existing or fabricated)
 
-## **Midterm Assignment Schedule:**
+## **Final Project Schedule:**
 * 11/12 - Final Project Proposal Due
 * 11/19 - Chipboard Prototype Due
 * 12/03 - Working Session
@@ -31,7 +31,7 @@ We will have a check-in together on campus. Bring your chipboard prototype, any 
 
 Send documentation of your progress on your prototype in PDF format illustrating your process. Include your initial sketches, what steps you took so far, and what you will be working on across the next week. DM to me on Slack.
 
-### **Midterm Presentations:**
+### **Final Presentations:**
 All presentations will be given in-person so prepare a Powerpoint, Keynote or Google Slides presentation of your work and send to me prior to class start.  
 Your presentation is to include at a minimum:  
 * An explanation of why you made what you made.
